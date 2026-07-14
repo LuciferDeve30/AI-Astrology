@@ -1,0 +1,785 @@
+"Hari horoscope.txt"
+
+Basic Details Avkahada Chakra
+
+Date & Time of Birth 26-Sep-1997 05:43:14 PM Lagna Pisces
+
+Place of Birth Puducherry, Puducherry Lagna Lord Jupiter
+
+Longitude | Latitude 79 E 48 | 11 N 54 Janma Rashi Cancer
+
+Time Zone GMT +05:30 Rashi Lord Moon
+
+KP Horary Number -- Janma Nakshatra Pushyami
+
+Ayanamsha Name [Krishnamurti (KP New)] Nakshatra Lord Saturn
+
+Ayanamsha Value 23:44:5.69 Nakshatra Paada 3
+
+Sidereal Time 17:53:47.22 Varna Brahmin (Based on Lagna)
+
+Vaara (Vedic Day) Shukravara (Venus) Varna Brahmin (Based on Janma Rashi)
+
+Tithi Krishna-Ekadashi (Mars) Vashya Jalachara (Aquatic)
+
+Yoga Shiva (Mercury) Yoni Mesha (Sheep)
+
+Karana Bava (Sun) Gana Deva (Divine)
+
+Hora Jupiter (05:01 PM - 06:00 PM) Nadi Madhya (Middle) (Pitta Dosha)
+
+Sunrise 05:59:52 AM Nadi Pada Aadi
+
+Sunset 06:04:21 PM Vihaga Vayas
+
+Vedic Sunrise 06:03:16 AM Tatwa Jala (Based on Lagna)
+
+Vedic Sunset 06:00:57 PM Tatwa Jala (Based on Janma Rashi)
+
+Samvatsara 1919 Eeshwara (Shaka) Sun Sign Virgo - Uttara Phalguni
+2054 Vikrithi (Vikram)
+
+Name First Letters Hoo, Hay Ho, Daa
+
+Chandra Maasa Bhadrapada (Amanta)
+Ashwayuja (Purnimanta)
+
+For Pisces Lagna Ghataka Chakra (Malefics)
+
+Benefics Moon, Mars Ghata Lagna Libra
+
+Malefics Sun, Mercury, Venus, Saturn Ghata Rashi Leo
+
+Neutral Jupiter Ghata Nakshatra Anuradha
+
+Yogakaraka [ None ] Ghata Prahara 1
+
+Marakas Mercury, Venus, Saturn Ghata Month Pushya
+
+Lucky Stone Yellow Sapphire (Pukhraj), Red Coral (Moonga) Ghata Vaara Budhavara (Mercury)
+
+Lucky Metal Gold Ghata Tithi [Bhadra Tithi]: 2, 7, 12
+
+Lucky Direction North-East Ghata Yoga Dhriti
+
+Ghata Karana Naga
+
+Consultant Astrologer: 
+
+Contact Number: 
+
+Address: 
+
+
+
+Name: Hari 2
+
+Planetary Positions for Rashi Chart (D-1)
+
+Planet Degree Rashi Nakshatra Paada Nakshatra Lord
+
+Lagna  4:24:07 Pisces U.Bhadrapada 1 Saturn
+
+Sun (GK)  9:43:03 Virgo U.Phalguni 4 Sun
+
+Moon (PK) 13:19:43 Cancer Pushyami 3 Saturn
+
+Mars (DK)  4:35:13 Scorpio Anuradha 1 Saturn
+
+Mercury (C) (AK) 26:08:23 Leo P.Phalguni 4 Venus
+
+Jupiter (R) (MK) 18:35:04 Capricorn Shravana 3 Moon
+
+Venus (BK) 22:53:16 Libra Vishakha 1 Jupiter
+
+Saturn (R) (AmK) 24:13:56 Pisces Revati 3 Mercury
+
+Rahu (R) 25:06:06 Leo P.Phalguni 4 Venus
+
+Ketu (R) 25:06:06 Aquarius P.Bhadrapada 2 Jupiter
+
+Uranus (R) 11:08:02 Capricorn Shravana 1 Moon
+
+Neptune (R)  3:29:20 Capricorn U.Ashadha 3 Sun
+
+Pluto  9:37:34 Scorpio Anuradha 2 Saturn
+
+[ (R): Retrograde  |  (C): Combust  |  (RC): Retrograde and Combust ]  [ Rahu / Ketu Option: Mean Nodes ]
+
+Rashi (D-1) Navamsa (D-9)
+
+As  4:24 Su 27:27 Ve 25:59 Ke(R) 15:55 Ju(R) 17:15
+Sa(R) 24:13 Ur(R) 10:12
+
+Ke(R) 25:06 Mo 13:19 Sa(R)  8:05
+Ne(R)  1:24
+
+Ne(R)  3:29
+Ur(R) 11:08
+Ju(R) 18:35 Ra(R) 25:06 Md 21:21 As  9:37
+
+Me(C) 26:08 Ma 11:16
+
+Ma  4:35 Md 12:22 Su  9:43 Me 25:15 Mo 29:57 Pl 26:38
+Pl  9:37 Ve 22:53 Ra(R) 15:55
+
+
+
+Name: Hari 3
+
+Bhava [Porphyry (Sripathi)] details:
+
+Bhava Bhava Start Bhava Cusp
+
+1 19:28:30  (Aquarius - Shatabhisha)  4:24:07  (Pisces - U.Bhadrapada)
+
+2 19:28:30  (Pisces - Revati)  4:32:52  (Aries - Ashwini)
+
+3 19:37:15  (Aries - Bharani)  4:41:38  (Taurus - Krittika)
+
+4 19:46:01  (Taurus - Rohini)  4:50:23  (Gemini - Mrigashira)
+
+5 19:46:01  (Gemini - Aridra)  4:41:38  (Cancer - Pushyami)
+
+6 19:37:15  (Cancer - Ashlesha)  4:32:52  (Leo - Makha)
+
+7 19:28:30  (Leo - P.Phalguni)  4:24:07  (Virgo - U.Phalguni)
+
+8 19:28:30  (Virgo - Hasta)  4:32:52  (Libra - Chitta)
+
+9 19:37:15  (Libra - Swati)  4:41:38  (Scorpio - Anuradha)
+
+10 19:46:01  (Scorpio - Jyeshta)  4:50:23  (Sagittarius - Moola)
+
+11 19:46:01  (Sagittarius - P.Ashadha)  4:41:38  (Capricorn - U.Ashadha)
+
+12 19:37:15  (Capricorn - Shravana)  4:32:52  (Aquarius - Dhanishta)
+
+Rashi (D-1) Bhava [Porphyry (Sripathi)]
+
+As  4:24 As Ke(R) Sa(R)
+Sa(R) 24:13
+
+Ke(R) 25:06 Mo 13:19 Mo
+
+Ne(R)  3:29
+Ur(R) 11:08
+Ju(R) 18:35 Ra(R) 25:06 Ju(R) Ur(R) Ne(R)
+
+Me(C) 26:08
+
+Ma  4:35 Md 12:22 Su  9:43 Ma Ve Pl Md Su Me Ra(R)
+Pl  9:37 Ve 22:53
+
+
+
+Name: Hari 4
+
+Vimshottari Dasha:  [ Dates indicate End date of Dasha / Bhukti  |  Days in Year applied: 365.256364 ]
+
+Saturn     (19 Years) Mercury     (17 Years) Ketu     (7 Years)
+
+30-Jun-1983    To    30-Jun-2002 30-Jun-2002    To    30-Jun-2019 30-Jun-2019    To    30-Jun-2026
+
+Saturn 02-Jul-1986 Mercury 25-Nov-2004 Ketu 26-Nov-2019
+
+Mercury 12-Mar-1989 Ketu 22-Nov-2005 Venus 25-Jan-2021
+
+Ketu 20-Apr-1990 Venus 22-Sep-2008 Sun 02-Jun-2021
+
+Venus 20-Jun-1993 Sun 30-Jul-2009 Moon 01-Jan-2022
+
+Sun 02-Jun-1994 Moon 29-Dec-2010 Mars 30-May-2022
+
+Moon 01-Jan-1996 Mars 26-Dec-2011 Rahu 18-Jun-2023
+
+Mars 09-Feb-1997 Rahu 15-Jul-2014 Jupiter 24-May-2024
+
+Rahu 17-Dec-1999 Jupiter 20-Oct-2016 Saturn 02-Jul-2025
+
+Jupiter 30-Jun-2002 Saturn 30-Jun-2019 Mercury 30-Jun-2026
+
+Venus     (20 Years) Sun     (6 Years) Moon     (10 Years)
+
+30-Jun-2026    To    30-Jun-2046 30-Jun-2046    To    29-Jun-2052 29-Jun-2052    To    30-Jun-2062
+
+Venus 29-Oct-2029 Sun 17-Oct-2046 Moon 30-Apr-2053
+
+Sun 29-Oct-2030 Moon 18-Apr-2047 Mars 29-Nov-2053
+
+Moon 29-Jun-2032 Mars 24-Aug-2047 Rahu 31-May-2055
+
+Mars 29-Aug-2033 Rahu 18-Jul-2048 Jupiter 29-Sep-2056
+
+Rahu 29-Aug-2036 Jupiter 06-May-2049 Saturn 30-Apr-2058
+
+Jupiter 30-Apr-2039 Saturn 18-Apr-2050 Mercury 29-Sep-2059
+
+Saturn 30-Jun-2042 Mercury 22-Feb-2051 Ketu 30-Apr-2060
+
+Mercury 30-Apr-2045 Ketu 30-Jun-2051 Venus 29-Dec-2061
+
+Ketu 30-Jun-2046 Venus 29-Jun-2052 Sun 30-Jun-2062
+
+Mars     (7 Years) Rahu     (18 Years) Jupiter     (16 Years)
+
+30-Jun-2062    To    30-Jun-2069 30-Jun-2069    To    30-Jun-2087 30-Jun-2087    To    01-Jul-2103
+
+Mars 26-Nov-2062 Rahu 12-Mar-2072 Jupiter 18-Aug-2089
+
+Rahu 15-Dec-2063 Jupiter 06-Aug-2074 Saturn 29-Feb-2092
+
+Jupiter 20-Nov-2064 Saturn 12-Jun-2077 Mercury 06-Jun-2094
+
+Saturn 29-Dec-2065 Mercury 30-Dec-2079 Ketu 13-May-2095
+
+Mercury 27-Dec-2066 Ketu 16-Jan-2081 Venus 11-Jan-2098
+
+Ketu 25-May-2067 Venus 17-Jan-2084 Sun 30-Oct-2098
+
+Venus 24-Jul-2068 Sun 11-Dec-2084 Moon 01-Mar-2100
+
+Sun 29-Nov-2068 Moon 12-Jun-2086 Mars 05-Feb-2101
+
+Moon 30-Jun-2069 Mars 30-Jun-2087 Rahu 01-Jul-2103
+
+
+Name: Hari 5
+
+KP Details: Planetary Positions for Rashi Chart [ KP New Ayanamsa: 23:44:5.69 ]
+
+Planet RL   NL   SL   SSL Degree Rashi Nakshatra Paada
+
+Lagna Ju   Sa   Sa   Ve  4:24:07 Pisces U.Bhadrapada 1
+
+Sun (GK) Me   Su   Ve   Me  9:43:03 Virgo U.Phalguni 4
+
+Moon (PK) Mo   Sa   Ra   Ju 13:19:43 Cancer Pushyami 3
+
+Mars (DK) Ma   Sa   Sa   Mo  4:35:13 Scorpio Anuradha 1
+
+Mercury (C)(AK) Su   Ve   Ke   Mo 26:08:23 Leo P.Phalguni 4
+
+Jupiter (R)(MK) Sa   Mo   Me   Mo 18:35:04 Capricorn Shravana 3 Moon
+
+Venus (BK) Ve   Ju   Sa   Su 22:53:16 Libra Vishakha 1 Jupiter
+
+Saturn (R)(AmK) Ju   Me   Ra   Ra 24:13:56 Pisces Revati 3 Mercury
+
+Rahu (R) Su   Ve   Me   Ra 25:06:06 Leo P.Phalguni 4
+
+Ketu (R) Sa   Ju   Me   Ra 25:06:06 Aquarius P.Bhadrapada 2
+
+Uranus (R) Sa   Mo   Ma   Ma 11:08:02 Capricorn Shravana 1 Moon
+
+Neptune (R) Sa   Su   Sa   Me  3:29:20 Capricorn U.Ashadha 3 Sun
+
+Pluto Ma   Sa   Ve   Sa  9:37:34 Scorpio Anuradha 2 Saturn
+
+Fortuna Sa   Su   Ve   Ve  8:00:47 Capricorn U.Ashadha 4
+
+[ KP Horary Number : -- ] [ RL - Rashi Lord, NL - Nakshatra Lord, SL - Sub Lord, SSL - Sub Sub Lord ]
+
+KP Rashi / Cusp Chart KP Navamsa Chart
+
+Sa(R) 24:13 II  8:39 III  8:18 IV  4:50 Su 27:27 Ve 25:59 Ke(R) 15:55 Ju(R) 17:15
+As  4:24 For 12:07 Ur(R) 10:12
+
+Ke(R) 25:06 V  1:12 Sa(R)  8:05
+XII  0:28 Mo 13:19 Ne(R)  1:24
+
+Ju(R) 18:35 VI  0:28
+Ur(R) 11:08 Ra(R) 25:06
+For  8:00 Me(C) 26:08 As  9:37
+Ne(R)  3:29 Ma 11:16
+XI  1:12
+
+Pl  9:37
+IX  8:18
+
+X  4:50 Ma  4:35 Ve 22:53 VII  4:24 Me 25:15 Mo 29:57 Pl 26:38
+VIII  8:39 Su  9:43 Ra(R) 15:55
+
+
+Name: Hari 6
+
+KP Details: Placidus Bhava details
+
+Bhava RL   NL   SL   SSL Cusp Rashi Nakshatra Paada
+
+1 Ju   Sa   Sa   Ve  4:24:07 Pisces U.Bhadrapada 1
+
+2 Ma   Ke   Ju   Ve  8:39:25 Aries Ashwini 3
+
+3 Ve   Su   Ve   Mo  8:18:52 Taurus Krittika 4
+
+4 Me   Ma   Ve   Ke  4:50:23 Gemini Mrigashira 4
+
+5 Mo   Ju   Ma   Ve  1:12:54 Cancer Punarvasu 4
+
+6 Su   Ke   Ke   Ju  0:28:47 Leo Makha 1
+
+7 Me   Su   Sa   Ma  4:24:07 Virgo U.Phalguni 3
+
+8 Ve   Ra   Ra   Ma  8:39:25 Libra Swati 1
+
+9 Ma   Sa   Ve   Ve  8:18:52 Scorpio Anuradha 2
+
+10 Ju   Ke   Ma   Ra  4:50:23 Sagittarius Moola 2
+
+11 Sa   Su   Ra   Ma  1:12:54 Capricorn U.Ashadha 2
+
+12 Sa   Ma   Me   Ve  0:28:47 Aquarius Dhanishta 3
+
+KP Bhava Chart Ruling Planets
+
+As Sa(R) Lagna Rashi Lord Jupiter
+
+Lagna Nakshatra Lord Saturn
+
+Ke(R) Mo
+
+Moon Rashi Lord Moon
+
+Ju(R) Ur(R) Ne(R) For Me Ra(R) Moon Nakshatra Lord Saturn
+
+Vedic Day Lord Shukravara (Venus)
+
+Pl Ma Ve Su
+
+
+Name: Hari 7
+
+KP Planet Significators
+
+Planet Level-A Level-B Level-C Level-D
+
+Sun 7 7 6 6
+
+Moon 1 5 11, 12 5
+
+Mars 1 8 11, 12 2, 9
+
+Mercury 8 6 3, 8 4, 7
+
+Jupiter 5 11 5 1, 10
+
+Venus 11 8 1, 10 3, 8
+
+Saturn 6 1 4, 7 11, 12
+
+Rahu 8 6 3, 8 -
+
+Ketu 11 12 1, 10 -
+
+Uranus 5 11 5 -
+
+Neptune 7 11 6 -
+
+Pluto 1 9 11, 12 -
+
+KP House Significators
+
+House Level-1 Level-2 Level-3 Level-4
+
+1 Mo, Ma, Pl Sa Ve, Ke Ju
+
+2 - - - Ma
+
+3 - - Me, Ra Ve
+
+4 - - Sa Me
+
+5 Ju, Ur Mo Ju, Ur Mo
+
+6 Sa Me, Ra Su, Ne Su
+
+7 Su, Ne Su Sa Me
+
+8 Me, Ra Ma, Ve Me, Ra Ve
+
+9 - Pl - Ma
+
+10 - - Ve, Ke Ju
+
+11 Ve, Ke Ju, Ur, Ne Mo, Ma, Pl Sa
+
+12 - Ke Mo, Ma, Pl Sa
+
+Level-A: House occupied by Nakshatra lord of planet. Level-1: Planets in Nakshatra of house occupants.
+
+Level-B: House occupied by planet. Level-2: Planets in house.
+
+Level-C: Houses owned by Nakshatra lord of planet. Level-3: Planets in Nakshatra of house owner.
+
+Level-D: Houses owned by planet. Level-4: Owner of house.
+
+
+Name: Hari 8
+
+KP Details: Aspect of Planets on Planets
+
+Sun Moon Mars Mercury Jupiter Venus Saturn Rahu Ketu Uranus Neptune Pluto
+Planet (159.72) (103.33) (214.59) (146.14) (288.58) (202.89) (354.23) (145.1) (325.1) (281.13) (273.49) (219.63)
+
+Sun -- -- Sext -- -- -- Oppn -- Oppn Trin -- Sext
+(159.72) (5.13|0.43) (14.51|0.32) (14.62|0.26) (1.42|2.29) (0.09|2.95)
+
+Moon Sext -- -- -- Oppn -- -- -- -- Oppn Oppn Trin
+(103.33) (3.61|1.19) (5.26|6.5) (2.19|8.54) (9.84|3.44) (3.7|1.15)
+
+Mars -- -- -- -- -- -- -- -- -- -- Sext Conj
+(214.59) (1.1|2.45) (5.04|6.64)
+
+Mercury Conj -- -- -- -- Sext -- -- Oppn Sqqd -- --
+(146.14) (13.58|0.95) (3.25|1.37) (1.04|9.31) (0.01|0.99)
+
+Jupiter -- -- -- -- -- -- Sext -- -- -- -- --
+(288.58) (5.65|0.18)
+
+Venus -- -- Conj -- Squr -- -- -- -- Trin -- -- --
+(202.89) (11.7|2.2) (4.3|0.85) (2.21|1.89)
+
+Saturn -- -- -- -- -- -- -- -- -- -- -- --
+(354.23)
+
+Rahu Conj -- -- Conj -- Sext -- -- Oppn -- -- --
+(145.1) (14.62|0.26) (1.04|9.31) (2.21|1.89) (0|10)
+
+Ketu -- -- -- -- -- -- -- -- -- -- -- --
+(325.1)
+
+Uranus -- -- -- -- Conj -- -- -- -- -- -- --
+(281.13) (7.45|5.03)
+
+Neptune -- -- -- -- -- -- -- -- -- Conj -- --
+(273.49) (7.64|4.9)
+
+Pluto -- -- -- -- -- -- Sqqd -- -- Sext -- --
+(219.63) (0.39|0.61) (1.51|2.25)
+
+KP Details: Aspect of Planets on KP Cusp
+
+Planet 1 2 3 4 5 6 7 8 9 10 11 12
+(334.4) (8.66) (38.31) (64.84) (91.22) (120.48) (154.4) (188.66) (218.31) (244.84) (271.22) (300.48)
+
+Sun Oppn -- -- -- -- -- -- -- Sext Squr -- --
+(159.72) (5.32|6.46) (1.4|2.3) (4.88|0.56)
+
+Moon -- -- -- -- -- -- -- Squr Trin -- Oppn --
+(103.33) (4.67|0.66) (5.01|0.49) (12.11|1.92)
+
+Mars Trin -- -- -- -- -- -- -- Conj -- Sext Squr
+(214.59) (0.18|2.91) (3.73|7.51) (3.37|1.31) (4.11|0.95)
+
+Mercury Oppn -- -- -- -- -- Conj -- Quin -- Trin --
+(146.14) (8.26|4.49) (8.26|4.49) (0.17|0.83) (5.08|0.46)
+
+Jupiter Ssqu -- -- -- -- -- -- -- -- -- -- Conj
+(288.58) (0.82|0.18) (11.9|2.07)
+
+Venus -- -- -- -- -- -- -- -- -- -- -- --
+(202.89)
+
+Saturn -- -- -- -- -- -- -- -- -- -- -- --
+(354.23)
+
+Rahu Oppn -- -- -- -- -- Conj -- -- -- -- --
+(145.1) (9.3|3.8) (9.3|3.8)
+
+Ketu Conj -- -- -- -- -- -- -- -- -- -- --
+(325.1) (9.3|3.8)
+
+Uranus -- -- -- -- -- -- -- -- -- -- -- --
+(281.13)
+
+Neptune Sext -- -- -- -- -- -- -- -- -- -- --
+(273.49) (0.91|2.54)
+
+Pluto Trin -- -- -- -- -- -- -- -- -- -- --
+(219.63) (5.22|0.39)
+
+Conjunction (Conj): Degree = 0 | Orb = 15 | Weight = 10 Semi-Square (Ssqu): Degree = 45 | Orb = 1 | Weight = 1
+Opposition (Oppn): Degree = 180 | Orb = 15 | Weight = 10 Nonile (Nonl): Degree = 40 | Orb = 1 | Weight = 1
+Trine (Trin): Degree = 120 | Orb = 6 | Weight = 3 Quintile (Quin): Degree = 72 | Orb = 1 | Weight = 1
+Square (Squr): Degree = 90 | Orb = 6 | Weight = 3 SesquiQuadrate (Sqqd): Degree = 135 | Orb = 1 | Weight = 1
+Sextile (Sext): Degree = 60 | Orb = 6 | Weight = 3 Quincunx (Qcun): Degree = 150 | Orb = 1 | Weight = 1
+
+
+
+Name: Hari 9
+
+KP Details: Nakshatra Nadi Signification
+
+Planet Nakshatra Lord Sub Lord
+
+Sun - [6,7] Sun - [6,7] Venus - [3,8]
+
+Moon - [5] Saturn - [1,11,12] Rahu - [4,6,7]
+
+Mars - [2,8,9] Saturn - [1,11,12] Saturn - [1,11,12]
+
+Mercury - [4,6,7] Venus - [3,8] Ketu - [1,2,4,6,7,8,9,11,12]
+
+Jupiter - [1,10,11] Moon - [5] Mercury - [4,6,7]
+
+Venus - [3,8] Jupiter - [1,10,11] Saturn - [1,11,12]
+
+Saturn - [1,11,12] Mercury - [4,6,7] Rahu - [4,6,7]
+
+Rahu - [4,6,7] Venus - [3,8] Mercury - [4,6,7]
+
+Ketu - [1,2,4,6,7,8,9,11,12] Jupiter - [1,10,11] Mercury - [4,6,7]
+
+
+
+Name: Hari 10
+
+Upagraha Positions for Rashi Chart (D-1)
+
+Upagraha Degree Rashi Nakshatra Paada Nakshatra Lord
+
+Maandi 12:22:26 Libra Swati 2 Rahu
+
+Gulika  1:29:58 Libra Chitta 3 Mars
+
+Dhuma 23:03:03 Capricorn Shravana 4 Moon
+
+Vyatipata  6:56:56 Gemini Aridra 1 Rahu
+
+Parivesha  6:56:56 Sagittarius Moola 3 Ketu
+
+Indrachapa 23:03:03 Cancer Ashlesha 2 Mercury
+
+Upaketu  9:43:03 Leo Makha 3 Ketu
+
+Kaala 13:43:45 Scorpio Anuradha 4 Saturn
+
+Mrityu 25:12:37 Sagittarius P.Ashadha 4 Venus
+
+Arthaprahara 17:57:14 Capricorn Shravana 3 Moon
+
+Yamaghantaka 13:00:18 Aquarius Shatabhisha 2 Rahu
+
+Upagraha options applied in calculation:
+
+1. Vyatipata = 360 Degree - Dhuma
+
+2. Gulika's Rise = Beginning of Saturn's Part
+
+3. Maandi's Rise = Middle of Saturn's Part
+
+4. Other Upagrahas rise at the Beginning of respective Planet's part
+
+
+
+Name: Hari 11
+
+Bhava Arudhas (Based on D-1 Bhava): [ Arudha Setting: Exceptions applied ]
+
+Pada Degree Rashi Nakshatra Paada Nakshatra Lord
+
+Arudha (AL)  2:46:00 Sagittarius Moola 1 Ketu
+
+Dhana (A2)  4:46:19 Gemini Mrigshira 4 Mars
+
+Bhratri (A3) 11:22:25 Aries Ashwini 4 Ketu
+
+Matri (A4) 17:52:39 Scorpio Jyeshta 1 Mercury
+
+Putra (A5) 22:15:19 Cancer Ashlesha 2 Mercury
+
+Roga (A6) 15:01:59 Libra Swati 3 Rahu
+
+Dara (A7) 17:52:39 Leo P.Phalguni 2 Venus
+
+Randhra (A8) 11:22:25 Scorpio Anuradha 3 Saturn
+
+Pitru (A9) 15:48:06 Gemini Aridra 3 Rahu
+
+Karma (A10)  2:46:00 Pisces P.Bhadrapada 4 Jupiter
+
+Labha (A11) 14:03:46 Gemini Aridra 3 Rahu
+
+Upapada (UL) 15:48:06 Pisces U.Bhadrapada 4 Saturn
+
+Bhava Arudhas (Based on D-1 Rashi):
+
+Pada Rashi Pada Rashi
+
+Arudha (AL) Scorpio Dhana (A2) Gemini
+
+Bhratri (A3) Pisces Matri (A4) Libra
+
+Putra (A5) Aries Roga (A6) Libra
+
+Dara (A7) Cancer Randhra (A8) Cancer
+
+Pitru (A9) Aquarius Karma (A10) Aquarius
+
+Labha (A11) Taurus Upapada (UL) Scorpio
+
+
+
+Name: Hari 12
+
+Hora (D-2) Drekkana (D-3)
+
+As 13:12 Me 18:25 Ju(R) 25:45 Ve  8:39
+Ra(R) 15:18 Ur(R)  3:24
+
+As Su
+Mo Ma
+Me Ve Md  7:07
+Ra(R) Ke(R)
+Ur(R) Ne(R)
+Pl
+
+Ju(R) Sa(R) Ne(R) 10:28
+Md
+
+Mo  9:59
+Ma 13:45
+Sa(R) 12:41 Ke(R) 15:18 Su 29:09
+Pl 28:52
+
+Chaturthamsha (D-4) Panchamsha (D-5)
+
+As 22:00
+Ma 22:56
+
+As 17:36 Ur(R) 14:32 Me 14:33 Mo  6:38 Ne(R) 17:26 Ve 24:26
+Ra(R) 10:24
+
+Pl  8:30 Ju(R) 14:20
+Ve  1:33
+
+Ne(R) 13:57 Ju(R)  2:55
+Md 19:29
+
+Me 10:41 Su 18:35
+Ra(R)  5:30 Ur(R) 25:40
+
+Su  8:52 Ma 18:20 Mo 23:18 Md  1:52 Sa(R)  1:09 Ke(R)  5:30 Pl 18:07
+Sa(R)  6:55 Ke(R) 10:24
+
+
+
+Name: Hari 13
+
+Shashtamsha (D-6) Saptamsha (D-7)
+
+Md 14:14 Ve 10:12 Mo  3:18 Su  8:01 Ma  2:06
+
+Ke(R) 25:42
+Ne(R) 24:25
+
+Sa(R) 25:23 Me  2:58 Pl  7:23
+Sa(R) 19:37
+
+Ju(R) 21:30 Ve 17:19 Ra(R) 25:42
+
+As 26:24 Me  6:50
+Ma 27:31 Ra(R)  0:36
+
+Mo 19:58 Su 28:18 Ne(R) 20:56 Ke(R)  0:36 Md 26:37 Ju(R) 10:05 As  0:48 Ur(R) 17:56
+Ur(R)  6:48 Pl 27:45
+
+Ashtamsha (D-8) Dashamsha (D-10)
+
+Me 29:07
+Ra(R) 20:48
+
+Ne(R) 27:54 Ke(R) 20:48 Ju(R)  5:50 Me 21:23 Ve 18:52
+Ur(R) 29:04 Ra(R) 11:01
+
+Sa(R) 13:51 Mo 16:37 Md  3:44 Mo 13:17
+Pl 17:00 Md  8:59 Sa(R)  2:19
+
+Ma  6:41 Ju(R) 28:40 Su  7:10
+Ma 15:52
+
+Ke(R) 11:01
+Ne(R)  4:53
+
+Su 17:44 As  5:13 As 14:01 Pl  6:15
+Ve  3:06 Ur(R) 21:20
+
+
+
+Name: Hari 14
+
+Ekadashamsha (D-11) Dwadashamsha (D-12)
+
+Ke(R)  6:07 Mo 26:37 As 18:25 As 22:49 Ur(R) 13:36 Me 13:40
+Ve 11:46 Ra(R)  1:13
+
+Ne(R) 11:52
+Pl 25:30
+
+Su 16:53 Md 28:29 Ve  4:39
+Md 16:06
+
+Ju(R) 24:25 Ne(R)  8:22 Ju(R) 13:00
+Sa(R) 26:33
+
+Su 26:36
+Mo  9:56
+
+Pl 15:53 Ur(R)  2:28 Ma 20:27 Me 17:32 Ma 25:02
+Ra(R)  6:07 Sa(R) 20:47
+
+Ke(R)  1:13
+
+Shodashamsha (D-16) Vimshamsha (D-20)
+
+Ju(R) 11:41
+Ra(R) 22:02
+
+Ve  6:12 Su  5:28 Ma  1:44 Ke(R) 22:02 Me 12:47 Ne(R)  9:46
+Ne(R) 25:49 Pl 12:31
+
+As 10:26 Su 14:21 Ve  7:45
+
+Ju(R) 27:21
+Pl  4:01
+
+Me 28:14 Mo 26:34
+Ra(R) 11:37 Sa(R)  4:38
+
+Sa(R) 27:43 Mo  3:15 Ma 13:23 Ke(R) 11:37 Md  7:28 Ur(R) 12:40 As 28:02
+Md 17:58 Ur(R) 28:08
+
+
+
+Name: Hari 15
+
+Chaturvimshamsha (D-24) Saptavimshamsha (D-27)
+
+Me 27:21
+Ra(R)  2:26
+
+Ur(R) 27:13 Ke(R)  2:26 Mo 19:53 Su 22:22 As 28:51 Ma  3:50 Ve 17:58
+Md 26:58 Me 15:46 Ur(R)  0:37
+
+Su 23:13
+Ve  9:18
+Sa(R) 11:34 Ra(R) 17:45
+Pl 21:01
+
+Ke(R) 17:45
+
+As 15:39 Ju(R) 26:01 Mo 29:52 Ju(R) 21:46 Sa(R) 24:16 Pl 19:54
+Ma 20:05 Ne(R) 23:44 Ne(R)  4:12 Md  4:05
+
+Me 25:35
+Ne(R) 19:33
+
+Sa(R)  6:58 Ra(R) 14:04 Md 14:57
+Ke(R) 14:04
+
+Me  4:11 Su 21:31 Su 28:42
+Ra(R)  3:03 Ur(R)  4:01 Ju(R) 23:22
+
+Md 11:13 Ke(R)  3:03 Pl 18:47 Ur(R) 25:21 Ve 15:31
+Pl 25:02
